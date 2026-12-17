@@ -136,7 +136,7 @@ End-to-end Python workflows (ASE, Pymatgen) for high-throughput screening, SLURM
    [doi:10.1021/acs.jpclett.5c03805](https://doi.org/10.1021/acs.jpclett.5c03805)
 2. Théo Bequet, Florian Brix, **Safouan Ziat**, Corentin Martinez, Laurent Piccolo, et al., *"The Tradeoff behind Optimal 3-Fold (C,N)-Coordinated Single-Atom Catalysts"*, **Nano Letters**, 2026.  
    [doi:10.1021/acs.nanolett.6c02777](https://doi.org/10.1021/acs.nanolett.6c02777)
-3. U. Khan, J. A. Okolie, **S. Ziat**, *"Activated carbon as catalyst support and electrocatalyst for industrial chemical reactions"*, in *Activated Carbon: Progress and Applications*, Ch. 9, **Elsevier**, 2025.  
+3. U. Khan, J. A. Okolie, **S. Ziat**, *"Activated carbon as catalyst support and electrocatalyst for various industrial chemical reactions"*, in *Activated Carbon: Progress and Applications*, Ch. 9, **Elsevier**, 2025.  
    [doi:10.1016/B978-0-443-13840-9.00009-3](https://doi.org/10.1016/B978-0-443-13840-9.00009-3)
 
 ---
@@ -145,7 +145,7 @@ End-to-end Python workflows (ASE, Pymatgen) for high-throughput screening, SLURM
 
 | Period | Degree | Institution |
 | :---: | :--- | :--- |
-| 2022–2026 | **Ph.D. in Materials Science & Solid-State Physics**<br>*Thesis: DFT Study of H₂ Dissociation on Transition-Metal Single-Atom Catalysts Supported on N-Doped Graphene* | Université de Lorraine, CNRS – Institut Jean Lamour |
+| 2022–2026 | **Ph.D. in Materials Science & Solid-State Physics**<br>*Thesis: Density Functional Theory Study of Hydrogen Dissociation on Transition–Metal Single–Atom Catalysts Supported on Nitrogen–Doped Graphene* | Université de Lorraine, CNRS – Institut Jean Lamour |
 | 2021–2022 | **M.Sc. in Condensed Matter & Nanophysics** (With Honours) | University of Strasbourg, IPCMS |
 | 2017–2019 | **M.Sc. in Advanced Materials & Renewable Energies** (With Honours) | Université Moulay Ismail, Meknès |
 
